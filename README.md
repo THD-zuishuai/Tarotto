@@ -1,2 +1,0 @@
-# Tarotto
-Tarotto everyday
